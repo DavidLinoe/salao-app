@@ -1,0 +1,7 @@
+<ul class="agendamento-list">
+  @for (item of agendamentos(); track item.id) {
+    <app-agendamento-item [agendamento]="item" />
+  } @empty {
+    <li>Nenhum registro.</li>
+  }
+</ul>

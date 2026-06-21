@@ -1,0 +1,7 @@
+@if (modal.current(); as component) {
+  <div class="modal-backdrop" (click)="modal.close()">
+    <div class="modal" (click)="$event.stopPropagation()">
+      <ng-container *ngComponentOutlet="component" />
+    </div>
+  </div>
+}

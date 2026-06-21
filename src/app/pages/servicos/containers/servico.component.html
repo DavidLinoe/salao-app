@@ -1,0 +1,6 @@
+<section class="servico-page">
+  @if (facade.loading()) {
+    <p>Carregando…</p>
+  }
+  <app-servico-list [servicos]="facade.servicos()" />
+</section>

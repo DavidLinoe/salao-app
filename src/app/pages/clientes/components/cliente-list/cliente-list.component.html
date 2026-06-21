@@ -1,0 +1,7 @@
+<ul class="cliente-list">
+  @for (item of clientes(); track item.id) {
+    <app-cliente-item [cliente]="item" />
+  } @empty {
+    <li>Nenhum registro.</li>
+  }
+</ul>

@@ -1,0 +1,6 @@
+<section class="cliente-page">
+  @if (facade.loading()) {
+    <p>Carregando…</p>
+  }
+  <app-cliente-list [clientes]="facade.clientes()" />
+</section>

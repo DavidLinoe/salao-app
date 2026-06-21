@@ -1,0 +1,13 @@
+import { TestBed } from '@angular/core/testing';
+import { provideHttpClient } from '@angular/common/http';
+import { ApiService } from './api.service';
+
+describe('ApiService', () => {
+  beforeEach(() => {
+    TestBed.configureTestingModule({ providers: [provideHttpClient()] });
+  });
+
+  it('é criado', () => {
+    expect(TestBed.inject(ApiService)).toBeTruthy();
+  });
+});

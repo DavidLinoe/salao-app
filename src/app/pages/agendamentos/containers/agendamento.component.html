@@ -1,0 +1,6 @@
+<section class="agendamento-page">
+  @if (facade.loading()) {
+    <p>Carregando…</p>
+  }
+  <app-agendamento-list [agendamentos]="facade.agendamentos()" />
+</section>

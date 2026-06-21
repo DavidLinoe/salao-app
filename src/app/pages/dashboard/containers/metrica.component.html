@@ -1,0 +1,6 @@
+<section class="metrica-page">
+  @if (facade.loading()) {
+    <p>Carregando…</p>
+  }
+  <app-dashboard-summary [dashboard]="facade.dashboard()" />
+</section>

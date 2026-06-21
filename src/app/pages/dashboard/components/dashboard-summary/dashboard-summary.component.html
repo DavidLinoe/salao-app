@@ -1,0 +1,7 @@
+<ul class="dashboard-summary">
+  @for (item of dashboard(); track item.id) {
+    <app-dashboard-chart [metrica]="item" />
+  } @empty {
+    <li>Nenhum registro.</li>
+  }
+</ul>

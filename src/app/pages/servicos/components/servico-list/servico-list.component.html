@@ -1,0 +1,7 @@
+<ul class="servico-list">
+  @for (item of servicos(); track item.id) {
+    <app-servico-item [servico]="item" />
+  } @empty {
+    <li>Nenhum registro.</li>
+  }
+</ul>
